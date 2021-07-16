@@ -9,8 +9,3 @@ The NWC Batch Export is a tool by BIM One that helps you export your 3D views in
 - Time saving 
 - Constant export through NWC files 
 - Naming convention is dealt within Revit
-
----
-
-In the [wiki](https://github.com/bimone/addins-NWCBatchExport/wiki) section, you will find most of the information from our documentation regarding the Import Export Excel Addin
-
